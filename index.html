@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTG Perfumes</title>
+  <meta name="description" content="GTG Perfumes landing page">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">
+         <img src="logo.png" width="38" height="32" alt="GTG Perfumes" style="border-radius: 20%;">
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="hamburger" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-box" aria-hidden="true"></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#products">Products</a></li>
+          <li><a href="#percentages">Why GTG</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-sm" href="#cart">Cart</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 class="h1">Fragrances that stay. Stories that linger.</h1>
+        <p class="lead">Crafted notes, clean ingredients, and subscription plans made for your routine.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">Shop perfumes</a>
+          <a class="btn btn-outline" href="#percentages">See why</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="hero.png" loading="eager" width="640" height="480" alt="Hero image">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="product">
+    <div class="container product-grid">
+      <div class="product-gallery">
+        <div class="gallery-stage">
+          <button class="gallery-arrow prev" aria-label="Previous image">‹</button>
+          <img class="gallery-main" src="varient1.png" loading="lazy" width="640" height="640">
+          <button class="gallery-arrow next" aria-label="Next image">›</button>
+        </div>
+        <div class="gallery-dots" role="tablist" aria-label="Gallery dots">
+          <button class="dot is-active" data-index="0" aria-label="Image 1"></button>
+          <button class="dot" data-index="1" aria-label="Image 2"></button>
+          <button class="dot" data-index="2" aria-label="Image 3"></button>
+        </div>
+
+        <div class="gallery-thumbs">
+          <button class="thumb" data-index="0">
+            <img class="thumbnail" src="verient2.png" loading="lazy" width="92" height="92" alt="Variant 1">
+          </button>
+          <button class="thumb" data-index="1">
+            <img class="thumbanil" src="varient3.png" loading="lazy" width="92" height="92" alt="Variant 2">
+          </button>
+          <button class="thumb" data-index="2">
+            <img class="thumbnail" src="varient1.png" loading="lazy" width="92" height="92" alt="Variant 3">
+          </button>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h2 class="h2">GTG Perfumes</h2>
+        <p class="product-desc">Select your fragrance and purchase type. Subscription plans expand for details.</p>
+
+        <form class="product-form" id="productForm">
+          <fieldset class="options-group">
+            <legend>Fragrances</legend>
+            <label class="radio">
+              <input type="radio" name="fragrance" value="classic" checked>
+              <span>Classic</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="fragrance" value="citrus">
+              <span>Citrus</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="fragrance" value="woody">
+              <span>Woody</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="options-group">
+            <legend>Purchase type</legend>
+            <label class="radio">
+              <input type="radio" name="purchase" value="single" checked>
+              <span>Single</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="purchase" value="double">
+              <span>Double</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="purchase" value="subscription">
+              <span>Subscription</span>
+            </label>
+          </fieldset>
+
+          <div class="subscription-panels">
+            <div class="panel panel-single" hidden>
+              <h3 class="h3">Single subscription</h3>
+              <p>One bottle every month. Cancel anytime.</p>
+              <ul class="feature-list">
+                <li>Free shipping</li>
+                <li>Member-only notes</li>
+              </ul>
+            </div>
+            <div class="panel panel-double" hidden>
+              <h3 class="h3">Double subscription</h3>
+              <p>Two bottles monthly, best for couples or collectors.</p>
+              <ul class="feature-list">
+                <li>Priority support</li>
+                <li>Exclusive early releases</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="cart-row">
+            <a id="addToCart" class="btn btn-wide" href="#" rel="nofollow">Add to cart</a>
+            <small class="sku" id="skuText" aria-live="polite">SKU: classic-single</small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="percentages" class="percentages">
+    <div class="container percentages-grid">
+      <div class="stat">
+        <span class="stat-number" data-target="84">0</span>
+        <span class="stat-label">Long-lasting satisfaction</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="78">0</span>
+        <span class="stat-label">Repeat subscribers</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-target="92">0</span>
+        <span class="stat-label">Recommend to a friend</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="h2">Pricing</h2>
+      <table class="pricing-table">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Includes</th>
+            <th>Price</th>
+            <th>Best for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Single</td>
+            <td>1 bottle</td>
+            <td>₹999</td>
+            <td>First-time users</td>
+          </tr>
+          <tr>
+            <td>Double</td>
+            <td>2 bottles</td>
+            <td>₹1,799</td>
+            <td>Couples & collectors</td>
+          </tr>
+          <tr>
+            <td>Subscription</td>
+            <td>Monthly delivery</td>
+            <td>₹799/mo</td>
+            <td>Regular users</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="container">
+      <h2 class="h2">Frequently asked questions</h2>
+      <details>
+        <summary>Are the notes gender-neutral?</summary>
+        <p>Yes, all notes are crafted to be universally appealing.</p>
+      </details>
+      <details>
+        <summary>Can I cancel anytime?</summary>
+        <p>Absolutely. Manage your plan from your account dashboard.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="logo.png" width="38" height="32" alt="GTG Perfumes logo" style="border-radius: 20%;">
+        <p class="fine">© 2025 GTG Perfumes. All rights reserved.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="logic.js" defer></script>
+</body>
+</html>
